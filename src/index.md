@@ -17,7 +17,7 @@ items:
     description: 2.87M public software repositories found on GitHub
     image: git.svg
     alt: Git logo
-    url: https://github.com/project-timestamper/timestamper/tree/main/docs/github_repos
+    url: https://github.com/project-timestamper/timestamper2/tree/main/docs/github_repos
     stamp-date: '2026-10-10'
   - name: Scholarly preprints
     image: preprint.png
@@ -52,7 +52,7 @@ items:
     alt: Drawing of the Wright brothers' flying machine from their patent
     sources:
       - description: 7.01M patents from the European Patent Office
-        url: https://github.com/project-timestamper/timestamper/tree/main/docs/epo_patents
+        url: https://github.com/project-timestamper/timestamper2/tree/main/docs/epo_patents
         stamp-date: '2026-09-09'
       - description: 13.9M patents from the United States Patent and Trademark Office
         url: https://github.com/project-timestamper/timestamper2/tree/main/docs/uspto_patents
