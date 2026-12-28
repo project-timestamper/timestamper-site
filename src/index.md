@@ -7,6 +7,12 @@ subtitle: Timestamp Collections
 description: We have permanently timestamped millions of works of art, literature, and science onto the Bitcoin blockchain, to provide verifiable proof they existed before generative AI made mass counterfeiting possible.
 stamp-date-label: 'Stamp date:'
 items:
+  - name: Software
+    description: 417.5M software snapshots from Software Heritage
+    image: dandelion.jpg
+    alt: A white fluffy dandelion seed head
+    url: https://github.com/project-timestamper/timestamper-softwareheritage/tree/main/docs
+    stamp-date: '2026-12-15'
   - name: AI models & data sets
     image: huggingface.svg
     alt: Hugging Face logo
