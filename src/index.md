@@ -11,8 +11,8 @@ items:
     description: More than 1 trillion web pages captured by the Internet Archive
     image: internet-archive.png
     alt: Internet Archive logo
-    url: https://github.com/project-timestamper/timestamper-wayback/tree/main/docs/wayback_cdx
-    stamp-date: '2026-11-20'
+    url: https://github.com/project-timestamper/timestamper-waybackmachine/tree/main/docs/wayback_cdx_map
+    stamp-date: '2026-12-05'
   - name: Git repositories
     description: 2.87M public software repositories found on GitHub
     image: git.svg
