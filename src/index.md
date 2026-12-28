@@ -7,6 +7,16 @@ subtitle: Timestamp Collections
 description: We have permanently timestamped millions of works of art, literature, and science onto the Bitcoin blockchain, to provide verifiable proof they existed before generative AI made mass counterfeiting possible.
 stamp-date-label: 'Stamp date:'
 items:
+  - name: AI models & data sets
+    image: huggingface.svg
+    alt: Hugging Face logo
+    sources:
+      - description: 3.33M models from Hugging Face
+        url: https://github.com/project-timestamper/timestamper2/tree/main/docs/hugging_face_models
+        stamp-date: '2026-12-15'
+      - description: 1.18M data sets from Hugging Face
+        url: https://github.com/project-timestamper/timestamper2/tree/main/docs/hugging_face_datasets
+        stamp-date: '2026-12-15'
   - name: Web Pages (Internet Archive)
     description: More than 1 trillion web pages captured by the Internet Archive
     image: internet-archive.png
